@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kali Terminal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="main-layout">
+        <!-- Main Terminal -->
+        <div class="terminal-container">
+            <div class="terminal-header">
+                <div class="terminal-buttons">
+                    <span class="btn close"></span>
+                    <span class="btn minimize"></span>
+                    <span class="btn maximize"></span>
+                </div>
+                <div class="terminal-title">mazen@kali:~# Embedded Systems Portfolio Terminal</div>
+            </div>
+        
+            <div class="terminal-body">
+                <div class="terminal-content" id="terminal-content">
+                    <!-- Welcome message -->
+                    <div class="terminal-line">
+                        <span class="prompt">┌──(mazen㉿kali)-[~]</span>
+                    </div>
+                    <div class="terminal-line">
+                        <span class="prompt">└─$ </span><span class="command">whoami</span>
+                    </div>
+                    <div class="output">Welcome to Mazen Touaiti's embedded systems portfolio terminal!</div>
+                    <div class="output">Specializing in PLC automation and industrial IoT solutions.</div>
+                    <div class="output">📋 Check the help panel on the right for available commands.</div>
+                    <div class="terminal-line">
+                        <span class="prompt">┌──(mazen㉿kali)-[~]</span>
+                    </div>
+                    <div class="terminal-line current-line">
+                        <span class="prompt">└─$ </span>
+                        <input type="text" id="command-input" class="command-input" autofocus>
+                        <span class="cursor">|</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Help Terminal Panel -->
+            <div class="help-terminal">
+                <div class="help-terminal-header">
+                    <div class="terminal-buttons">
+                        <span class="btn close help-close" id="helpToggle"></span>
+                        <span class="btn minimize"></span>
+                        <span class="btn maximize"></span>
+                    </div>
+                    <div class="terminal-title">help@kali:~# Command Reference</div>
+                </div>
+                <div class="help-terminal-body">
+                    <div class="help-content-fixed">
+                        <div class="help-section-fixed">
+                            <div class="help-title-fixed">
+                                <i class="fas fa-terminal"></i> Available Commands:
+                            </div>
+                            <div class="command-list-fixed">
+                                <div class="command-row">
+                                    <span class="command-item-fixed">about</span>
+                                    <span class="command-desc-fixed">Personal information</span>
+                                </div>
+                                <div class="command-row">
+                                    <span class="command-item-fixed">skills</span>
+                                    <span class="command-desc-fixed">Technical expertise</span>
+                                </div>
+                                <div class="command-row">
+                                    <span class="command-item-fixed">projects</span>
+                                    <span class="command-desc-fixed">Portfolio projects</span>
+                                </div>
+                                <div class="command-row">
+                                    <span class="command-item-fixed">contact</span>
+                                    <span class="command-desc-fixed">Contact information</span>
+                                </div>
+                                <div class="command-row">
+                                    <span class="command-item-fixed">certifications</span>
+                                    <span class="command-desc-fixed">Professional certs</span>
+                                </div>
+                                <div class="command-separator"></div>
+                                <div class="command-row">
+                                    <span class="command-item-fixed">clear</span>
+                                    <span class="command-desc-fixed">Clear screen</span>
+                                </div>
+                                <div class="command-row">
+                                    <span class="command-item-fixed">history</span>
+                                    <span class="command-desc-fixed">Command history</span>
+                                </div>
+                                <div class="command-row">
+                                    <span class="command-item-fixed">help</span>
+                                    <span class="command-desc-fixed">Show help info</span>
+                                </div>
+                                <div class="command-row">
+                                    <span class="command-item-fixed">toggle-help</span>
+                                    <span class="command-desc-fixed">Hide/show this panel</span>
+                                </div>
+                                <div class="command-row">
+                                    <span class="command-item-fixed">whoami</span>
+                                    <span class="command-desc-fixed">User information</span>
+                                </div>
+                                <div class="command-row">
+                                    <span class="command-item-fixed">ls</span>
+                                    <span class="command-desc-fixed">List sections</span>
+                                </div>
+                                <div class="command-row">
+                                    <span class="command-item-fixed">pwd</span>
+                                    <span class="command-desc-fixed">Current directory</span>
+                                </div>
+                                <div class="command-row">
+                                    <span class="command-item-fixed">neofetch</span>
+                                    <span class="command-desc-fixed">System info</span>
+                                </div>
+                                <div class="command-separator"></div>
+                                <div class="help-title-fixed">
+                                    <i class="fas fa-file-alt"></i> File Commands:
+                                </div>
+                                <div class="command-row">
+                                    <span class="command-item-fixed">cat readme.txt</span>
+                                    <span class="command-desc-fixed">Welcome info</span>
+                                </div>
+                                <div class="command-row">
+                                    <span class="command-item-fixed">cat skills.txt</span>
+                                    <span class="command-desc-fixed">Skills summary</span>
+                                </div>
+                                <div class="command-row">
+                                    <span class="command-item-fixed">cat projects.txt</span>
+                                    <span class="command-desc-fixed">Projects list</span>
+                                </div>
+                                <div class="command-row">
+                                    <span class="command-item-fixed">cat contact.txt</span>
+                                    <span class="command-desc-fixed">Contact details</span>
+                                </div>
+                                <div class="command-separator"></div>
+                                <div class="help-title-fixed">
+                                    <i class="fas fa-keyboard"></i> Shortcuts:
+                                </div>
+                                <div class="command-row">
+                                    <span class="command-item-fixed">↑/↓</span>
+                                    <span class="command-desc-fixed">Navigate history</span>
+                                </div>
+                                <div class="command-row">
+                                    <span class="command-item-fixed">Tab</span>
+                                    <span class="command-desc-fixed">Auto-complete</span>
+                                </div>
+                                <div class="command-row">
+                                    <span class="command-item-fixed">Ctrl+L</span>
+                                    <span class="command-desc-fixed">Clear screen</span>
+                                </div>
+                            </div>
+                            <div class="help-footer">
+                                <div class="help-tip">
+                                    <i class="fas fa-lightbulb"></i>
+                                    Tip: Click anywhere on the main terminal to focus the input
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+
+    <!-- Hidden content for commands -->
+        <div id="hidden-content" style="display: none;">
+            <div id="about-content">
+                <div class="ascii-art">
+        ███╗   ███╗ █████╗ ███████╗███████╗███╗   ██╗    ████████╗ ██████╗ ██╗   ██╗ █████╗ ██╗████████╗██╗
+        ████╗ ████║██╔══██╗╚══███╔╝██╔════╝████╗  ██║    ╚══██╔══╝██╔═══██╗██║   ██║██╔══██╗██║╚══██╔══╝██║
+        ██╔████╔██║███████║  ███╔╝ █████╗  ██╔██╗ ██║       ██║   ██║   ██║██║   ██║███████║██║   ██║   ██║
+        ██║╚██╔╝██║██╔══██║ ███╔╝  ██╔══╝  ██║╚██╗██║       ██║   ██║   ██║██║   ██║██╔══██║██║   ██║   ██║
+        ██║ ╚═╝ ██║██║  ██║███████╗███████╗██║ ╚████║       ██║   ╚██████╔╝╚██████╔╝██║  ██║██║   ██║   ██║
+        ╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝╚═╝  ╚═══╝       ╚═╝    ╚═════╝  ╚═════╝ ╚═╝  ╚═╝╚═╝   ╚═╝   ╚═╝
+        
+        ███████╗███╗   ███╗██████╗ ███████╗██████╗ ██████╗ ███████╗██████╗     ███████╗███╗   ██╗ ██████╗ 
+        ██╔════╝████╗ ████║██╔══██╗██╔════╝██╔══██╗██╔══██╗██╔════╝██╔══██╗    ██╔════╝████╗  ██║██╔════╝ 
+        █████╗  ██╔████╔██║██████╔╝█████╗  ██║  ██║██║  ██║█████╗  ██║  ██║    █████╗  ██╔██╗ ██║██║  ███╗
+        ██╔══╝  ██║╚██╔╝██║██╔══██╗██╔══╝  ██║  ██║██║  ██║██╔══╝  ██║  ██║    ██╔══╝  ██║╚██╗██║██║   ██║
+        ███████╗██║ ╚═╝ ██║██████╔╝███████╗██████╔╝██████╔╝███████╗██████╔╝    ███████╗██║ ╚████║╚██████╔╝
+        ╚══════╝╚═╝     ╚═╝╚═════╝ ╚══════╝╚═════╝ ╚═════╝ ╚══════╝╚═════╝     ╚══════╝╚═╝  ╚═══╝ ╚═════╝ 
+                </div>
+                <div class="info-section">
+                    <span class="info-label">[+] Name:</span> <span class="info-value">Mazen Touaiti</span>
+                    <span class="info-label">[+] Role:</span> <span class="info-value">Embedded Systems & Mobile Engineer</span>
+                    <span class="info-label">[+] Location:</span> <span class="info-value">Tunisia, Ariana</span>
+                    <span class="info-label">[+] Email:</span> <span class="info-value">touaitimazen@gmail.com</span>
+                    <span class="info-label">[+] Phone:</span> <span class="info-value">+216 54 609 427</span>
+                    <span class="info-label">[+] Experience:</span> <span class="info-value">5+ Projects, 2+ Certifications</span>
+                    <span class="info-label">[+] Specialization:</span> <span class="info-value">PLC Automation, Industrial IoT</span>
+                    <span class="info-label">[+] Status:</span> <span class="info-value">Available for opportunities</span>
+                </div>
+            </div>
+
+            <div id="skills-content">
+                <div class="skills-category">
+                    <span class="category-title">[+] Programming Languages:</span>
+                    <div class="skill-list">
+                        <span class="skill-item">C/C++</span>
+                        <span class="skill-item">Python</span>
+                        <span class="skill-item">JavaScript</span>
+                        <span class="skill-item">HTML/CSS</span>
+                        <span class="skill-item">Java</span>
+                        <span class="skill-item">Ladder Logic</span>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <span class="category-title">[+] Embedded Systems:</span>
+                    <div class="skill-list">
+                        <span class="skill-item">ARM Cortex-M</span>
+                        <span class="skill-item">ESP32</span>
+                        <span class="skill-item">STM32</span>
+                        <span class="skill-item">Arduino</span>
+                        <span class="skill-item">Raspberry Pi</span>
+                        <span class="skill-item">AVR/PIC</span>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <span class="category-title">[+] Industrial Automation:</span>
+                    <div class="skill-list">
+                        <span class="skill-item">PLC Programming</span>
+                        <span class="skill-item">Siemens S7</span>
+                        <span class="skill-item">Allen Bradley</span>
+                        <span class="skill-item">Schneider Electric</span>
+                        <span class="skill-item">HMI Design</span>
+                        <span class="skill-item">SCADA</span>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <span class="category-title">[+] Industrial Protocols:</span>
+                    <div class="skill-list">
+                        <span class="skill-item">Modbus</span>
+                        <span class="skill-item">Profibus</span>
+                        <span class="skill-item">CAN Bus</span>
+                        <span class="skill-item">Ethernet/IP</span>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <span class="category-title">[+] Control Systems:</span>
+                    <div class="skill-list">
+                        <span class="skill-item">PID Control</span>
+                        <span class="skill-item">Safety Systems</span>
+                        <span class="skill-item">Process Control</span>
+                        <span class="skill-item">Motor Drives</span>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <span class="category-title">[+] Tools & Software:</span>
+                    <div class="skill-list">
+                        <span class="skill-item">TIA Portal</span>
+                        <span class="skill-item">EPLAN</span>
+                        <span class="skill-item">Proteus</span>
+                        <span class="skill-item">Altium Designer</span>
+                        <span class="skill-item">Git</span>
+                        <span class="skill-item">Kali Linux</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="projects-content">
+                <div class="project-item">
+                    <span class="project-title">[+] Industrial Process Control System</span>
+                    <span class="project-desc">└── PLC-based automation system for industrial process control</span>
+                    <span class="project-tech">    Technologies: Siemens TIA Portal, HMI Design, Process Control</span>
+                </div>
+                <div class="project-item">
+                    <span class="project-title">[+] TravelWise Flight Management</span>
+                    <span class="project-desc">└── Comprehensive flight booking and management system</span>
+                    <span class="project-tech">    Technologies: Java, Database Management, Web Development</span>
+                    <span class="project-link">    GitHub: https://github.com/mazentouaiti/AirPlan_PiDev_3B4</span>
+                </div>
+                <div class="project-item">
+                    <span class="project-title">[+] Agil Distribution App</span>
+                    <span class="project-desc">└── Mobile application for distribution management and logistics</span>
+                    <span class="project-tech">    Technologies: Flutter, Mobile Development, Backend Integration</span>
+                    <span class="project-link">    GitHub: https://github.com/mazentouaiti/Agil_App_stage</span>
+                </div>
+                <div class="project-item">
+                    <span class="project-title">[+] Smart Car Controller</span>
+                    <span class="project-desc">└── IoT-based vehicle control and supervision system</span>
+                    <span class="project-tech">    Technologies: ESP32, Mobile App, Real-time Communication</span>
+                    <span class="project-link">    GitHub: https://github.com/mazentouaiti</span>
+                </div>
+                <div class="project-item">
+                    <span class="project-title">[+] Robot Arm ESP32 Controller</span>
+                    <span class="project-desc">└── Embedded system for robotic arm control using ESP32</span>
+                    <span class="project-tech">    Technologies: ESP32, Servo Control, Embedded Programming</span>
+                    <span class="project-link">    GitHub: https://github.com/mazentouaiti</span>
+                </div>
+            </div>
+
+            <div id="contact-content">
+                <div class="contact-methods">
+                    <span class="contact-item">[+] Email: touaitimazen@gmail.com</span>
+                    <span class="contact-item">[+] Phone: +216 54 609 427</span>
+                    <span class="contact-item">[+] Location: Tunisia, Ariana</span>
+                    <span class="contact-item">[+] LinkedIn: https://www.linkedin.com/in/mazen-touaiti-37ba42233/</span>
+                    <span class="contact-item">[+] GitHub: https://github.com/mazentouaiti</span>
+                </div>
+                <div class="ascii-contact">
+        ╔═══════════════════════════════════════════════════════╗
+        ║  Embedded Systems Engineer & Industrial Automation    ║
+        ║  Specialist ready to collaborate on your next         ║
+        ║  project! Feel free to reach out for innovative       ║
+        ║  solutions in PLC programming and IoT development.    ║
+        ╚═══════════════════════════════════════════════════════╝
+                </div>
+            </div>
+
+            <div id="certifications-content">
+                <div class="cert-category">
+                    <span class="category-title">[+] Professional Certifications:</span>
+                    <div class="cert-list">
+                        <div class="cert-item">
+                            <span class="cert-name">Licensed PLC Automation Engineer</span>
+                            <span class="cert-desc">Industrial automation systems programming and implementation</span>
+                        </div>
+                        <div class="cert-item">
+                            <span class="cert-name">Embedded Systems Specialist</span>
+                            <span class="cert-desc">Microcontroller programming and IoT development</span>
+                        </div>
+                        <div class="cert-item">
+                            <span class="cert-name">Industrial IoT Solutions Expert</span>
+                            <span class="cert-desc">Connected industrial systems and communication protocols</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="cert-category">
+                    <span class="category-title">[+] Academic Background:</span>
+                    <div class="cert-list">
+                        <div class="cert-item">
+                            <span class="cert-name">IT Engineering Student</span>
+                            <span class="cert-desc">Advanced engineering degree with focus on embedded systems</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="cert-category">
+                    <span class="category-title">[+] Achievement Statistics:</span>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Completed Projects</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label">Certifications</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">8+</span>
+                            <span class="stat-label">Technology Stacks</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="help-content">
+                <div class="help-section">
+                    <span class="help-title">Available Commands:</span>
+                    <div class="command-list">
+                        <span class="command-item">about</span> <span class="command-desc">- Display personal information</span>
+                        <span class="command-item">skills</span> <span class="command-desc">- Show technical skills and expertise</span>
+                        <span class="command-item">projects</span> <span class="command-desc">- List portfolio projects</span>
+                        <span class="command-item">contact</span> <span class="command-desc">- Get contact information</span>
+                        <span class="command-item">certifications</span> <span class="command-desc">- Display professional certifications</span>
+                        <span class="command-item">clear</span> <span class="command-desc">- Clear terminal screen</span>
+                        <span class="command-item">history</span> <span class="command-desc">- Show command history</span>
+                        <span class="command-item">whoami</span> <span class="command-desc">- Display current user info</span>
+                        <span class="command-item">ls</span> <span class="command-desc">- List available sections</span>
+                        <span class="command-item">pwd</span> <span class="command-desc">- Show current directory</span>
+                        <span class="command-item">neofetch</span> <span class="command-desc">- Display system information</span>
+                        <span class="command-item">cat [file]</span> <span class="command-desc">- Display file contents</span>
+                        <span class="command-item">exit</span> <span class="command-desc">- Close terminal</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>    
+    <script src="script.js"></script>
+</body>
+</html>
